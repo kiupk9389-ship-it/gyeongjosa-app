@@ -52,6 +52,8 @@
     if (c === "auth/user-disabled") return "사용이 중지된 계정이에요.";
     if (c === "auth/too-many-requests") return "여러 번 틀려서 잠시 막혔어요. 조금 뒤에 다시 해 주세요.";
     if (c === "auth/network-request-failed") return "인터넷 연결을 확인해 주세요.";
+    if (c === "auth/configuration-not-found" || c === "auth/operation-not-allowed" || (e && String(e.message).indexOf("CONFIGURATION_NOT_FOUND") >= 0))
+      return "Firebase 로그인 설정이 아직 안 돼 있어요. Firebase 콘솔 > Authentication에서 이메일/비밀번호를 켜 주세요.";
     if (c.indexOf("auth/") === 0) return "이메일 또는 비밀번호가 맞지 않아요.";
     return "문제가 생겼어요. 다시 해 주세요.";
   }

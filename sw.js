@@ -1,6 +1,6 @@
 // 앱 화면 파일을 폰에 저장해 두고(인터넷이 없어도 열리게), 새 버전이 있으면 받아옵니다.
 // 명단 데이터는 여기서 다루지 않아요 (Firebase가 따로 관리).
-const CACHE = "gyeongjosa-v1";
+const CACHE = "gyeongjosa-v2";
 const SHELL = ["./", "index.html", "style.css", "shell.css", "shell.js", "app.js", "firebase-config.js",
   "manifest.webmanifest", "vendor/firebase-app-compat.js", "vendor/firebase-auth-compat.js",
   "vendor/firebase-firestore-compat.js", "icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png"];
