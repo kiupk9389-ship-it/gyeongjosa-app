@@ -1,0 +1,4 @@
+*.json.bak
+backup*.json
+*백업*.json
+node_modules/
